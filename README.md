@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# 🦄 Day 1 Mastery Project
+- **Live:** [Vercel Link Yahan Paste Karein]
+- **Stack:** Next.js 14, TypeScript, Tailwind CSS, Edge Runtime
+- **Focus:** Performance-first setup, clean architecture, production-ready deployment
+- **Status:** ✅ Live | 📝 Documented | 🔄 Next: API Route + Lighthouse CI
+
+---
+## 📓 Daily Dev Log
+### Day 1 - [Aaj ki Date]
+- ✅ Node, VS Code, Git setup complete
+- ✅ Next.js project initialized with TS + Tailwind + App Router
+- ✅ Edge runtime hint added, responsive UI deployed
+- ⏱️ Time: ~2 hours
+- 🔍 Learned: `create-next-app` flags, Server Components, Vercel deployment flow
+- ❓ Next Question: How to enforce strict TypeScript rules globally?
